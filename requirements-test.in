@@ -6,4 +6,4 @@
 #
 # PyYAML: the tests parse the repository's YAML files (Dependabot, workflows, later the pack's
 # configs and rules).
-pyyaml==6.0.3
+pyyaml==6.0.4
