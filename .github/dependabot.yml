@@ -13,15 +13,14 @@ updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: weekly
-      day: monday
+      interval: monthly
     cooldown:
       default-days: 7
     commit-message:
       prefix: ci
       include: scope
     labels: [dependencies]
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 2
     groups:
       actions:
         patterns: ["*"]
@@ -33,15 +32,14 @@ updates:
   - package-ecosystem: pip
     directory: /
     schedule:
-      interval: weekly
-      day: monday
+      interval: monthly
     cooldown:
       default-days: 7
     commit-message:
       prefix: build
       include: scope
     labels: [dependencies]
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 2
     groups:
       dev-tools:
         patterns: ["*"]
@@ -56,15 +54,14 @@ updates:
   - package-ecosystem: docker-compose
     directory: /demo
     schedule:
-      interval: weekly
-      day: monday
+      interval: monthly
     cooldown:
       default-days: 7
     commit-message:
       prefix: build
       include: scope
     labels: [dependencies]
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 2
     ignore:
       - dependency-name: "*"
         update-types: ["version-update:semver-major", "version-update:semver-minor", "version-update:semver-patch"]
